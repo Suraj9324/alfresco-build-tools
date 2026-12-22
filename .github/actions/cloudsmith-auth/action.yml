@@ -40,7 +40,7 @@ runs:
         echo "service-slug=${slug}" >> "$GITHUB_OUTPUT"
 
     - name: Authenticate with Cloudsmith
-      uses: cloudsmith-io/cloudsmith-cli-action@47384d5b769aec2c7dc513fafaa1c043d2993f40 # v3.2.3
+      uses: cloudsmith-io/cloudsmith-cli-action@588ab68e633b5d891e63f9135ec265c053f2fedf # v3.5.1
       with:
         oidc-namespace: ${{ inputs.oidc-namespace }}
         oidc-service-slug: ${{ steps.slug.outputs.service-slug }}
